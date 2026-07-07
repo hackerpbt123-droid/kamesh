@@ -1,0 +1,6 @@
+{
+  "name": "Food Delivery Multi-Role Ecosystem",
+  "description": "An interactive, fully-synchronized multi-role food delivery platform representing the complete lifecycle across Customer, Restaurant Partner, and Delivery Partner applications.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
